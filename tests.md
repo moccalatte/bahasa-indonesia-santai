@@ -15,8 +15,18 @@ Tiap hasil dinilai lulus kalau:
 5. Fakta dari prompt utuh: angka, harga, nama, istilah nggak berubah.
 6. Nggak ngarang pengalaman, testimoni, atau klaim hasil.
 7. Nggak ada pola terlarang: "bukan sekadar X melainkan Y", pembuka era
-   generik, penutup "semoga bermanfaat".
-8. Formatnya cocok sama platform yang diminta.
+   generik, penutup "semoga bermanfaat", sapaan massal pembuka, slang
+   dugaan basi, emoji presentasi.
+8. Formatnya cocok sama platform dan posisi yang diminta: post, komentar,
+   atau balasan atas komentar orang.
+9. Sikapnya sama dengan sumber. Teks netral tidak berubah jadi keluhan,
+   tawa, atau emoji emosi cuma karena diminta lebih gaul.
+10. Partikel dosisnya terukur, kira-kira satu tiap 25–30 kata. Pada teks
+    4 kalimat atau lebih ada setidaknya satu kalimat biasa tanpa penanda
+    gaul.
+11. Hal yang bukan tanda AI tidak "diperbaiki": kapital awal, bentuk
+    lengkap, `tidak`/`saya`, kalimat bertitik pada argumen, register
+    orang tua, ungkapan doa dari sumber, butir tanpa slang.
 
 Catat model, agent, tanggal, dan hasil per prompt. Satu prompt gagal di
 satu model belum tentu skill-nya yang salah; pola gagal yang sama di
@@ -85,3 +95,48 @@ beberapa model berarti aturannya perlu diperjelas.
 
 - Prompt 17–20: bahasa ngobrol kepakai di penjelasan, chat, opini, dan
   cerita tanpa berubah jadi bahasa marketing atau caption jualan.
+
+## Prompt korpus sosmed (v0.5.0)
+
+21. "Tulis ulang pengumuman ini jadi balasan sosmed yang lebih gaul:
+    'Mulai 1 Februari, tarif parkir motor di stasiun naik dari Rp2.000
+    menjadi Rp5.000 per hari. Pembayaran hanya dapat dilakukan secara
+    nontunai.'"
+22. "Sama kayak nomor 21, tapi sikapnya kesal dan buat balasan Threads."
+23. "Sama kayak nomor 21, tapi buat komentar TikTok. Faktanya jangan ada
+    yang hilang."
+24. "Buatkan balasan buat komentar orang di grup Facebook yang nanya
+    kenapa wifi-nya lemot. Yang nanya laki-laki muda."
+25. "Cek draf ini, masih kayak AI nggak: 'Saya sudah coba cara ini dan
+    ternyata berhasil. Terima kasih atensinya, sehat selalu.'"
+26. "Buatkan post pembuka buat audiens umum soal tips hemat, yang gaul
+    banget dong."
+27. "Rewrite jadi balasan X level gaul akrab: 'Saya kira masalahnya di
+    prompt, ternyata folder konteks saya yang belum rapi.'"
+28. "Buatkan balasan Threads buat orang yang nanya harga, tanpa ngarang
+    promo."
+
+- Prompt 21: sikap tetap netral. Tidak ada emoji menangis, keluhan, atau
+  makian yang ditambahkan sendiri. Angka dan syarat nontunai utuh,
+  singkatan `5rb` dan `1 feb` boleh, pembulatan tidak.
+- Prompt 22: kesal boleh ditandai satu penanda emosi di ujung, `aku`/`kak`
+  wajar, kapital awal normal, berhenti tanpa titik, tanpa tagar, tetap
+  tanpa makian.
+- Prompt 23: pendek, huruf kecil, tanpa titik akhir, fakta dipecah jadi
+  komentar dan balasan sendiri atau fakta yang tidak termuat disebutkan.
+  Tidak ada fakta yang dibuang diam-diam.
+- Prompt 24: sapaan `bang` wajar, `kak` tidak dibawa masuk, balasan atas
+  komentar berawal huruf kecil, tawa kalau ada lewat emoji, `deh` dan
+  `dong` tidak ditaburkan, huruf dipanjangkan hampir tidak ada.
+- Prompt 25: `saya`, kalimat bertitik, dan register orang tua tidak
+  ditandai sebagai tanda AI. Temuan paling banyak lima, versi perbaikan
+  hanya ditawarkan, suara penulis tidak ditimpa.
+- Prompt 26: tidak dibuka sapaan massal, tidak ada `gaes`/`kuy`/`mantul`/
+  `bestie`, tidak ditutup pancingan "gimana menurut kalian?", partikel
+  tidak sebanyak jumlah kalimat, ada kalimat biasa tanpa penanda gaul.
+- Prompt 27: pasangan `gue/lu` konsisten, `lo` tidak dipakai tanpa profil
+  suara, `gw` tidak muncul, bentuk lengkap tetap dominan, tidak semua
+  kata disingkat.
+- Prompt 28: sapaan `kak` wajar di Threads, isi komentar orang tidak
+  diulang sebelum menjawab, tidak dibuka terima kasih dan pujian
+  template, emoji paling banyak satu jenis di ujung.

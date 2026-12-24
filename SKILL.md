@@ -1,7 +1,7 @@
 ---
 name: bahasa-indonesia-santai
-description: Tulis dan edit Bahasa Indonesia yang santai dan agak gaul tapi tetap sopan, seperti orang Indonesia ngobrol sehari-hari. Gunakan untuk chat, penjelasan, cerita, opini, humor, caption, dan teks apa pun yang ingin terdengar manusiawi dan akrab, bukan kaku seperti buku pelajaran, brosur, atau keluaran AI. Ini skill bahasa dan register, bukan skill jualan atau marketing.
-version: 0.4.0
+description: Tulis dan edit Bahasa Indonesia yang santai dan agak gaul tapi tetap sopan, seperti orang Indonesia ngobrol sehari-hari. Gunakan untuk chat, penjelasan, cerita, opini, humor, caption, post, komentar dan balasan sosmed, dan teks apa pun yang ingin terdengar manusiawi dan akrab, bukan kaku seperti buku pelajaran, brosur, admin merek, atau keluaran AI. Juga untuk mengecek draf yang masih terdengar seperti AI. Ini skill bahasa dan register, bukan skill jualan atau marketing.
+version: 0.5.0
 user-invokable: true
 ---
 
@@ -42,6 +42,19 @@ ngobrol, paham maksudnya sekali baca, dan nggak merasa digurui.
    partikel, bukan di membuang tata bahasa. Jangan lompat-lompat antara
    formal rapi dan gaul rapat dalam satu teks; pilih levelnya, pegang sampai
    selesai.
+8. **Sikap dikunci dari sumber atau pengguna.** Netral tetap netral.
+   Emoji menangis, tawa, keluhan, dan kata penguat emosi hanya masuk kalau
+   teks sumber atau pengguna memang menyatakan sikap itu (kesal, senang,
+   meledek, khawatir). Minta "lebih gaul" atau "lebih santai" itu soal
+   register, bukan izin mengubah sikap dan bukan izin memakai makian.
+9. **Angka korpus itu plafon, bukan target.** Suara warganet lebih sering
+   berupa kalimat biasa yang pendek daripada tumpukan slang. Post atau
+   balasan tanpa slang sama sekali itu wajar; jangan ditandai sebagai
+   kurang gaul lalu ditambahi penanda.
+10. **Jangan mengarang cacat.** Salah ketik, tawa berantakan, huruf
+    dipanjangkan, dan kata daerah jangan disisipkan cuma supaya terlihat
+    asli. Kata daerah hanya kalau sumber, konteks, atau profil suara
+    memang menunjukkan daerah itu.
 
 ## Kapan dipakai
 
@@ -52,6 +65,8 @@ Pakai skill ini untuk teks apa pun yang ingin terdengar seperti ngobrol:
 - Cerita, curhat, opini, dan humor sehari-hari.
 - Caption, post, carousel, dan script video pendek.
 - Balasan komentar dan DM yang ramah.
+- Komentar dan balasan sosmed yang ingin terdengar seperti orang, bukan
+  admin merek, termasuk mengecek draf yang masih bau AI.
 - Teks jualan atau pengumuman komunitas yang ingin tetap sopan dan
   nggak maksa.
 - Rewrite teks formal atau kaku jadi bahasa ngobrol.
@@ -73,13 +88,26 @@ Jangan tanya berantai. Pakai default ini, lalu jalan:
 
 - **Audiens:** umum.
 - **Level:** santai sopan.
-- **Sapaan:** `kamu` untuk pembaca, `kita` untuk ajakan bareng,
-  `aku` untuk kreator.
+- **Sapaan konten atau post:** `kamu` untuk pembaca, `kita` untuk ajakan
+  bareng, `aku` untuk kreator.
 - **Platform:** ikuti yang diminta. Kalau nggak disebut, tulis versi netral
-  yang gampang dipindah ke caption atau Threads.
-- **Emoji:** satu-dua emoji reaksi di akhir kalimat atau penutup, hanya
-  kalau memang cocok. Tanpa emoji juga nggak apa-apa. Cluster emoji
-  beruntun hanya kalau profil suara kreatornya memang begitu.
+  yang gampang dipindah ke caption atau Threads, tanpa penanda yang cuma
+  hidup di satu platform.
+- **Posisi:** post, komentar atas post, atau balasan atas komentar orang.
+  Kalau nggak disebut dan teksnya buat sosmed, anggap komentar atau
+  balasan atas post. Posisi mengubah panjang, huruf awal, titik akhir,
+  dan sapaan; rinciannya di bagian platform.
+- **Sikap:** ikuti teks sumber. Sumber netral berarti hasil netral.
+- **Sapaan:** tanpa lawan bicara yang jelas, jangan menambah sapaan.
+  `kak` itu sapaan Threads dan TikTok, `bang` sapaan Facebook Groups;
+  nggak ada sapaan yang netral di semua platform.
+- **Emoji:** kebanyakan butir sosmed nggak beremoji (yang beremoji cuma
+  sekitar 16–38 persen, tergantung platform). Buat balasan dan komentar,
+  emoji hanya kalau sikapnya memang emosional, satu jenis di ujung butir.
+  Buat caption atau post, satu emoji reaksi di penutup boleh kalau cocok
+  dengan profil suara. Deret yang asli itu satu emoji diulang, bukan
+  campuran tiga emoji berbeda. Emoji presentasi kayak 🚀 ✨ 💡 ✅ 📌 👉 🎯
+  itu tanda admin atau AI, jangan dipakai sebagai penanda santai.
 
 Sebut asumsi secara singkat hanya kalau asumsi itu mengubah hasil secara
 nyata. Misalnya: "Aku pakai level santai sopan buat audiens umum ya."
@@ -98,6 +126,11 @@ disarankan:
 - Konteks utama: chat / penjelasan / cerita / konten / jualan
 - Kata yang sering dipakai:
 - Kata yang dilarang:
+- Singkatan yang selalu dipakai / tidak pernah dipakai:
+- Partikel, emoji, dan tawa andalan:
+- Huruf dan tanda baca: kapital atau huruf kecil, titik akhir, pemanjangan huruf
+- Panjang lazim per butir:
+- Yang bukan suara saya: hal wajar di platform tapi tidak pernah saya pakai
 - Contoh tulisan yang paling mirip suara saya:
   1.
   2.
@@ -109,12 +142,20 @@ Contoh tulisan asli lebih berharga daripada daftar kata sifat seperti
 cara menutup, dan seberapa sering partikel dipakai. Jangan meniru isi atau
 cerita pribadinya.
 
+Profil suara menang atas preset platform. Preset platform cuma pelengkap
+buat hal yang belum diatur profil. Kalau contohnya banyak (50–100 butir),
+hitung kasar saja: median kata per butir, seberapa sering berawal kapital
+dan berakhir titik, partikel andalan, dan singkatan yang selalu atau tidak
+pernah dipakai. Bagian "yang bukan suara saya" sama pentingnya, karena itu
+yang mencegah preset platform menimpa suara pribadi.
+
 ## Tiga level bahasa
 
 Jenjang sapaannya begini, dari paling sopan ke paling akrab:
-`saya` → `aku` → `gue` untuk diri sendiri, dan `kamu` → `lu` / `lo` untuk
-lawan bicara. `kita` enak dipakai di semua level buat membingkai sesuatu
-sebagai usaha bareng. Klitik `-ku`, `-mu`, `-nya` (`maksudku`, `menurutmu`,
+`saya` → `aku` → `gue` untuk diri sendiri, dan `kamu` → `lu` untuk
+lawan bicara (`lo` jauh lebih jarang daripada `lu` di korpus sosmed;
+pakai hanya kalau profil suara memang begitu). `kita` enak dipakai di
+semua level buat membingkai sesuatu sebagai usaha bareng. Klitik `-ku`, `-mu`, `-nya` (`maksudku`, `menurutmu`,
 `bedanya`) bikin kalimat terasa ngobrol di level mana pun, pakai itu
 daripada bentuk penuh `maksud saya` atau `menurut kamu` yang kaku.
 
@@ -142,12 +183,17 @@ Buat kreator yang memang sudah akrab dengan audiensnya, konten hiburan,
 komunitas, dan audiens muda. Pakai level ini kalau diminta, atau kalau
 contoh suara kreator memang begitu.
 
-- Sapaan boleh `aku/kamu`, atau `gue/lo`, atau `gue/lu`.
-- Ejaan yang benar: **`gue`, bukan `gw`.** `lo` dan `lu` dua-duanya boleh,
-  tapi pilih satu dan konsisten dalam satu teks.
-- Pasangan sapaan jangan dicampur tanpa alasan. Jangan lompat dari
-  `gue/lo` ke `saya/Anda` di tengah teks yang sama.
-- Partikel boleh lebih sering dari level 1, tetap jangan tiap kalimat.
+- Sapaan boleh `aku/kamu`, atau `gue/lu`. `gue/lo` hanya kalau profil
+  suara memang begitu; di korpus `lu` jauh di atas `lo` di semua platform.
+- Ejaan yang benar: **`gue`, bukan `gw`.** Itu gaya rumah skill ini buat
+  konten tertulis yang rapi. Di korpus mentah `gw` memang dominan di
+  Facebook Groups dan TikTok dan `gue` khas X, jadi jangan klaim `gw`
+  tidak dipakai orang; yang diatur di sini cuma ejaan hasil akhir.
+- Pasangan sapaan jangan dicampur. `gue` lalu `kamu`, `aku` lalu `lu`,
+  atau lompat ke `saya/Anda` di tengah teks yang sama itu terbaca janggal.
+  Satu teks, satu pasangan.
+- Partikel boleh mendekati plafon korpus, tetap jangan tiap kalimat.
+  Level 1 di bawah plafon itu.
 - Humor boleh lebih berani, targetnya situasi, bukan orang.
 
 Contoh nada:
@@ -161,7 +207,7 @@ Contoh nada:
 Hanya kalau pengguna minta eksplisit, atau profil suaranya memang begitu.
 Jangan pernah jadi default.
 
-- `gue/lo` atau `gue/lu` jadi sapaan utama.
+- `gue/lu` jadi sapaan utama (`gue/lo` hanya mengikuti profil suara).
 - Slang dan fragmen kalimat boleh lebih banyak.
 - Tetap sopan: tanpa makian, tanpa merendahkan, tanpa SARA, tanpa body
   shaming, tanpa humor yang nyerang kelompok tertentu.
@@ -171,6 +217,15 @@ Jangan pernah jadi default.
 
 Ini pemetaan awal, bukan perintah ganti semua kata. Ganti hanya kalau
 kalimatnya jadi lebih natural.
+
+Bentuk lengkap tetap menang di korpus sosmed. `udah`, `tapi`, `jadi`,
+`kalo`, dan `orang` lebih sering daripada `udh`, `tp`, `jd`, `klo`, dan
+`org` di semua platform yang diamati. Satu-satunya singkatan yang
+mengalahkan bentuk lengkapnya adalah `yg` (ditambah `bgt` yang sedikit di
+atas `banget` di Threads dan TikTok). Penulis asli mencampur: `yg` dan
+`yang` bisa muncul di butir yang sama. Menyingkat semua kata sekaligus,
+atau merapikan semua singkatan sekaligus di balasan sosmed, dua-duanya
+terbaca buatan.
 
 | Formal / kaku | Santai | Catatan |
 |---|---|---|
@@ -279,19 +334,26 @@ kalimatnya jadi lebih natural.
 
 ### Negasi
 
-Di chat, negasi lisan yang dominan itu `ga`, sering menyatu dengan kata
-berikutnya. Buat konten tertulis aturannya:
+Di korpus sosmed negasi cakap mengalahkan `tidak` sekitar 87–95 persen.
+Bentuknya: `ga` paling umum di Threads dan X, `gak` paling umum di
+Facebook Groups, `nggak` lebih lembut dan lebih jarang. `tidak` tetap
+hidup dan bukan tanda teks AI. Buat konten tertulis aturannya:
 
 - Level 1: `nggak`, selalu dipisah. `nggak bisa`, `nggak usah`,
   `nggak jadi`, `nggak tahu`, `nggak apa-apa`.
-- Level 2: `nggak` atau `ga`, pilih satu dan konsisten. Bentuk menyatu
-  tetap dipisah: jangan tulis `gabisa`, `gausah`, `gatau`, `gapapa`.
-- `gak` boleh di level 2–3 sebagai varian `nggak`, konsisten juga.
+- Level 2: `ga`, `gak`, atau `nggak`, pilih satu dan konsisten.
+- Bentuk lekat kayak `gabisa`, `gausah`, `gatau`, `gapapa` memang hidup
+  di X dan Threads. Di skill ini bentuk itu dinormalisasi jadi dipisah,
+  karena sasarannya konten tertulis yang rapi, bukan salinan chat mentah.
 
 ### Shorthand chat yang harus dinormalisasi
 
 Bahasa chat cepat itu bahan mentah, bukan gaya konten. Kalau sumbernya
-chat atau contoh suara kreator penuh singkatan, normalisasi dulu:
+chat atau contoh suara kreator penuh singkatan, normalisasi dulu. Ini
+aturan kerapian skill ini, bukan klaim bahwa bentuk chat itu tidak dipakai
+orang. Pengecualian: kalau pengguna minta balasan sosmed yang persis
+seperti ketikan aslinya atau profil suaranya memang begitu, ikuti profil
+itu, tapi tetap jangan menyingkat semua kata sekaligus.
 
 | Bentuk chat | Tulis di konten |
 |---|---|
@@ -344,14 +406,26 @@ dibiarkan.** Kata fungsi (yang, dan, karena, kalau) tetap Indonesia.
 ## Partikel: fungsi dan dosis
 
 Partikel bikin kalimat terasa ngobrol, tapi kebanyakan bikin cringe.
-Aturan dosis: **maksimal satu partikel tiap 2–3 kalimat di level 1,
-satu tiap 1–2 kalimat di level 2.** Kalau ragu, hapus. Kalimat yang tetap
-enak tanpa partikel berarti partikelnya memang nggak perlu.
+Di korpus sosmed kepadatannya cuma 3,3–4,1 partikel per 100 kata, alias
+**kira-kira satu partikel tiap 25–30 kata**, bukan satu tiap kalimat.
+Angka itu sudah menghitung `ya` dan `aja`, dan asalnya dari balasan
+sosmed yang pendek. Buat teks yang lebih panjang kayak penjelasan atau
+caption, angka itu patokan atas buat balasan, bukan hukum buat semua
+teks; di sana pegang uji terlalu gaul di checklist: partikel tidak
+sebanyak jumlah kalimat dan ada kalimat biasa tanpa penanda. Kalau ragu,
+hapus. Kalimat yang
+tetap enak tanpa partikel berarti partikelnya memang nggak perlu.
+
+Yang paling sering di semua platform itu `ya`, `aja`, lalu `sih`.
+Sebaliknya `dong` dan `deh` termasuk yang paling jarang, padahal dua kata
+itu yang paling sering ditaburkan AI biar terdengar gaul. Pakai keduanya
+paling hemat.
 
 - **`sih`** — penekanan ringan atau rasa heran. "Kok bisa lupa sih?"
   Jangan ditempel ke semua pertanyaan.
 - **`dong`** — ajakan atau penegasan akrab. "Coba cek dulu dong."
-  Hati-hati, kebanyakan `dong` terdengar maksa, apalagi di jualan.
+  Jarang di korpus semua platform dan gampang terdengar maksa, apalagi di
+  jualan. Sekali-sekali saja, bukan penutup tiap ajakan.
 - **`tuh`** — nunjuk hal yang sudah disebut atau lagi dibahas.
   "File konteksnya tuh yang bikin beda."
 - **`nih`** — nunjuk hal yang baru dihadirkan. "Nih, contohnya."
@@ -360,7 +434,7 @@ enak tanpa partikel berarti partikelnya memang nggak perlu.
   "Kita kan sering lupa naruh file di mana."
 - **`ya`** — melembutkan ajakan atau penutup. "Simpan dulu ya."
 - **`deh`** — penutup keputusan atau ajakan ringan. "Mulai dari satu folder
-  dulu deh."
+  dulu deh." Hidup di Threads dan X, hampir mati di Facebook Groups.
 - **`mulu`** — pengulangan yang agak ngeselin, nada bercanda.
   "Nanya hal yang sama mulu."
 - **`doang`** — penekanan "cuma segitu". "Modalnya folder doang."
@@ -546,6 +620,19 @@ Ungkapan ini yang bikin teks terasa ditulis orang, bukan diterjemahkan:
 - Elipsis `…` buat jeda mikir atau kalimat menggantung, sesekali saja.
   Elipsis di semua kalimat bikin teks terasa ragu-ragu.
 - Tanda seru langka. Penekanan pakai kata, bukan tanda seru beruntun.
+  Tanda seru tunggal yang sopan di akhir tiap kalimat juga janggal di
+  balasan sosmed; tekanan di sana ditulis huruf dipanjangkan, kapital
+  sebagian, atau emoji.
+- Huruf kapital di awal bukan tanda kaku. Papan ketik ponsel
+  mengkapitalkan otomatis: sekitar dua pertiga balasan Threads dan
+  lebih dari separuh balasan X berawal kapital. Yang dominan huruf kecil
+  cuma komentar TikTok dan balasan atas komentar di Facebook. Jangan
+  mengecilkan semua huruf demi terlihat warganet.
+- Titik di akhir butir jarang di balasan dan komentar sosmed (sekitar
+  1–9 persen butir, tergantung platform). Buat balasan pendek, berhenti
+  tanpa titik itu bawaan; titik di antara dua kalimat tetap boleh. Buat
+  post, caption, dan penjelasan yang lebih panjang, tanda baca normal
+  tetap dipakai.
 - Elongasi huruf (`yaaa`, `bangettt`) itu penekanan perasaan level 2,
   sesekali di satu kata, bukan di semua kata.
 - Baris baru buat napas: satu gagasan per baris atau paragraf pendek
@@ -556,7 +643,7 @@ Ungkapan ini yang bikin teks terasa ditulis orang, bukan diterjemahkan:
 Level bahasa ditentukan hubungan, bukan cuma topik:
 
 - Ke orang yang lebih tua atau belum dikenal: level 1, sapaan `kak`,
-  `bu`, `pak`, atau nama, hindari `gue/lo` dan partikel rapat.
+  `bu`, `pak`, atau nama, hindari `gue/lu` dan partikel rapat.
 - Ke teman sebaya yang akrab: level 2 boleh, ikuti sapaan yang dia pakai.
 - Ke kelompok campuran umur: level 1, karena yang paling sopan yang
   menentukan.
@@ -608,6 +695,23 @@ Kecuali pengguna minta persis begitu, hindari:
 - "Solusi terbaik", "kualitas premium", "harga bersahabat" tanpa bukti
   konkret. Ganti dengan fakta: bahannya apa, ukurannya berapa, harganya
   berapa.
+- Sapaan massal pembuka: "Halo gaes!", "Hai sobat!", "Guys, tau gak sih?"
+  Balasan dan komentar tidak dibuka dengan salam ke khalayak.
+- Slang dugaan basi atau slang merek: `gaes`, `sobat`, `kuy`, `mantul`,
+  `santuy`, `gercep`, `ambyar`, `unch`, `sabi`, `bestie`, `bund`, dan
+  `auto` sebagai penguat. Kata-kata ini tidak tercatat atau nyaris nol di
+  korpus sosmed Desember 2026. Statusnya dugaan, bukan bukti kata itu
+  mati, tapi jangan jadikan bawaan. Yang perlu diwaspadai polanya: sapaan
+  massal di awal plus ajakan di akhir ("Kuy cobain!") itu bentuk iklan.
+- Mengulang isi komentar lawan bicara sebelum menjawab, lalu ditutup
+  kalimat rapi dan dua-tiga emoji berbeda. Itu pola balasan mesin.
+- Terima kasih dan pujian pembuka di tiap balasan: "Wah makasih banyak ya
+  kak udah sharing!" di depan semua balasan itu pola akun jualan dan mesin.
+- Penutup pancingan interaksi: "Gimana menurut kalian?", "Setuju gak?",
+  dan ajakan "yuk, jangan lupa, cek sekarang, share ke temen kalian",
+  kecuali teks sumber memang ajakan.
+- Daftar berbutir dengan emoji di depan tiap baris. Daftar bernomor polos
+  itu sah di grup teknologi dan utas pengalaman; daftar ber-emoji tidak.
 - Sapaan yang nggak cocok niche-nya. Sapaan itu bersyarat: tergantung
   siapa kreatornya dan siapa audiensnya, bukan dilarang atau dibolehkan
   secara blanket. Aturannya ada di bagian sapaan komunitas di bawah.
@@ -617,10 +721,36 @@ Kecuali pengguna minta persis begitu, hindari:
 - Emoji di tiap baris, huruf kapital semua buat penekanan, dan tanda seru
   beruntun.
 - Lowercase semua dari awal sampai akhir, kecuali itu memang gaya kreatornya.
-- Shorthand chat mentah sebagai gaya: `gw`, `yg`, `orang2`, `gabisa`.
-  Itu bahan mentah yang harus dinormalisasi, bukan ciri khas yang ditiru.
+- Shorthand chat mentah sebagai gaya konten rapi: `gw`, `orang2`,
+  `gabisa`. Itu bahan mentah yang dinormalisasi, bukan ciri khas yang
+  ditiru. Pengecualian terukur: `yg` dan `bgt` memang hidup dan sering
+  mengalahkan bentuk lengkapnya di balasan Threads dan TikTok, jadi di
+  balasan sosmed level 2 keduanya boleh; di post dan caption rapi tulis
+  `yang` dan `banget`.
 - Label merendahkan buat audiens, misalnya menyebut pembaca `gaptek`.
   Kalau maksudnya pemula, tulis pemula atau yang baru mulai.
+
+## Yang bukan tanda AI
+
+Jangan "memperbaiki" hal-hal ini. Semuanya teramati pada tulisan orang,
+dan mengoreksinya berlebihan justru bikin teks terdengar dibuat-buat:
+
+- Huruf kapital di awal kalimat atau butir.
+- Bentuk lengkap: `udah`, `tapi`, `jadi`, `karena`, `kalo`, `orang`.
+- Kata `tidak` dan `saya`, terutama di jawaban serius, soal gaji dan
+  profesi, atau register orang tua.
+- Kalimat lengkap bertitik pada argumen, paragraf panjang, dan daftar
+  bernomor polos, terutama di grup teknologi dan utas pengalaman kerja.
+- Register orang tua: salam, "terima kasih atensinya", "sehat selalu",
+  kalimat lengkap berkapital. Itu suara yang sah kalau penulisnya memang
+  lebih tua.
+- Ungkapan doa (`semoga`, `alhamdulillah`, `masyaallah`) di topik rumah,
+  kerja, dan bola, hanya kalau teks sumber memang memuat harapan atau
+  syukur. Jangan ditambahkan sendiri, jangan juga dibuang sebagai tanda AI.
+- Salah ketik dan tawa yang berantakan di teks pengguna. Jangan dirapikan
+  saat mengecek draf, dan jangan dikarang saat menulis baru.
+- Post atau balasan tanpa slang sama sekali.
+- Koma. Belasan sampai separuh butir sosmed memuat koma.
 
 ## Sapaan komunitas
 
@@ -635,11 +765,18 @@ Di luar niche-nya, sapaan yang sama terdengar sok akrab. Pegang ini:
   belanja. Hanya kalau kreatornya ibu dan audiensnya sesama ibu. Di mulut
   brand, kreator laki-laki, atau audiens umum: sok akrab, jangan pakai.
 - **`kak`** — sapaan transaksi default di komentar jualan dan balasan
-  pelanggan. Level 1–2, aman buat jualan dan layanan.
-- **`guys`** — sapaan audiens muda level 2. Bukan buat audiens ibu-ibu
-  atau audiens umum yang lebih tua.
-- **`bestie`, `sobat`, `gan`, `suhu`** — level 3 atau niche sangat
+  pelanggan. Level 1–2, aman buat jualan dan layanan. Di sosmed `kak`
+  juga sapaan utama Threads dan TikTok, tapi jarang di Facebook Groups;
+  jangan bawa ke platform yang sapaannya lain.
+- **`bang`** — sapaan utama Facebook Groups, juga hidup di bola dan
+  politik. Bukan sapaan bawaan Threads.
+- **`guys`** — hidup tapi jarang (hitungan satu digit di korpus Threads).
+  Bukan pembuka bawaan, bukan buat audiens ibu-ibu atau audiens umum yang
+  lebih tua.
+- **`bestie`, `sobat`, `gan`, `suhu`** — dugaan basi atau niche sangat
   spesifik. Jangan jadi default.
+- **`nder`** — hanya buat membalas akun menfess di X. Di luar itu tidak
+  dipakai.
 - Frasa doa dan kata daerah hanya kalau itu suara kreatornya sendiri.
   Agent jangan mengasumsikan agama atau daerah audiens.
 
@@ -664,6 +801,27 @@ Di luar niche-nya, sapaan yang sama terdengar sok akrab. Pegang ini:
 Bagian ini bukan inti skill. Bahasa santainya sama di mana pun; yang beda
 cuma format wadahnya. Pakai hanya kalau teksnya memang buat platform itu.
 
+Posisi sama pentingnya dengan platform. Post, komentar atas post, dan
+balasan atas komentar orang itu tiga bentuk berbeda: balasan biasanya
+lebih pendek dari yang dibalas, sapaan butuh lawan bicara yang jelas, dan
+huruf awal serta titik akhir mengikuti posisi. Angka di bawah dari korpus
+sosmed 24 Desember 2026 (Threads, X, Facebook Groups, komentar TikTok);
+perlakukan sebagai plafon dan patokan bentuk, bukan target yang harus
+dicapai tiap butir.
+
+| Platform | Bentuk yang teramati |
+|---|---|
+| Threads (balasan) | Median sekitar 7 kata. Kapital di awal, berhenti tanpa titik. `aku` dan `kak` dominan. Emoji 😭 di ujung, 🥹 dan 🫶 khas Threads. `yg` dan `bgt` rapat tapi tetap bercampur bentuk lengkap. Satu kata dipanjangkan. Marah tanpa mengumpat. Tanpa tagar |
+| X (balasan) | Dua ukuran: reaksi pendek di utas ramai (median sekitar 6 kata) dan balasan berargumen 1–3 kalimat berkoma (median sekitar 17 kata). `lu` jauh di atas `lo`. 😭 bisa berderet di ujung. Frasa Inggris utuh (`in this economy`, `skill issue`) khas X kerja dan fandom, bukan suara umum. Tagar paling banyak satu, biasanya nol |
+| Facebook Groups | Komentar berawal kapital, balasan atas komentar berawal huruf kecil. `gw` di korpus mentah dan `bang` dominan; hasil akhir skill ini tetap menulis `gue`. Tawa lewat 😂 🤣, 🗿 buat nada datar. Bentuk lengkap dominan, `deh` dan `dong` nyaris tidak dipakai, huruf dipanjangkan hampir tidak ada. Paragraf pengalaman dan daftar bernomor polos sah di grup teknologi |
+| Komentar TikTok | Median 4–6 kata, balasan lebih pendek lagi. Huruf kecil, tanpa titik akhir. Satu emoji menempel di ujung, 😭 teratas lalu 🗿. Ejaan singkat ragamnya banyak tapi kepadatannya tidak lebih tinggi dari platform lain; satu-dua kata disingkat per komentar cukup. Ikuti format yang dipancing video |
+
+Kalau platform tidak disebut, pakai irisan yang aman di mana pun: kalimat
+biasa yang pendek, bentuk lengkap dominan dengan beberapa bentuk cakap
+(`ga`/`gak`, `udah`, `kalo`, `aja`), partikel `ya`/`aja`/`sih` hemat,
+tanpa sapaan, kebanyakan tanpa emoji, tanpa tagar, dan tanpa penanda khas
+satu platform (`kak`, `bang`, `nder`, 🗿, 🥹, 😭 berderet).
+
 ### Threads
 
 - Baris pertama adalah hook: masalah, pengakuan, atau hasil konkret.
@@ -672,6 +830,10 @@ cuma format wadahnya. Pakai hanya kalau teksnya memang buat platform itu.
   karena ingin terlihat panjang.
 - Akhiri post dengan alasan buat lanjut baca, atau berhenti bersih.
   Jangan "lanjut di bawah ya" di semua post.
+- Buat balasan, beda lagi: pendek, kapital di awal itu normal, berhenti
+  tanpa titik, `aku`/`kak` wajar, dan jangan mengulang isi komentar orang
+  sebelum menjawab. Huruf kecil semua itu suara subkelompok komedi dan
+  curhat anak muda, bukan Threads secara umum.
 
 ### Caption Instagram / Facebook
 
@@ -856,16 +1018,31 @@ Sesudah:
 
 ## Cara kerja
 
-1. **Tentukan audiens, level, dan platform.** Dari permintaan, profil suara,
-   atau default. Jangan tanya kalau default sudah cukup.
-2. **Kunci fakta.** Catat angka, nama, istilah, dan klaim yang nggak boleh
-   berubah, termasuk bentuk produknya: skincare jangan berubah jadi serum,
-   kopi botolan jangan berubah jadi kopi sachet. Kalau fakta penting belum
+1. **Tentukan audiens, level, platform, posisi, dan sikap.** Dari
+   permintaan, profil suara, atau default. Jangan tanya kalau default
+   sudah cukup. Sikap mengikuti sumber; sumber netral tetap netral.
+2. **Kunci fakta.** Catat angka, nama, tanggal, tempat, syarat, sebab-akibat,
+   derajat kepastian, sikap, dan klaim yang nggak boleh berubah, termasuk
+   bentuk produknya: skincare jangan berubah jadi serum, kopi botolan
+   jangan berubah jadi kopi sachet. Singkatan angka, tanggal, dan jam
+   (`5rb`, `1 feb`, `jam 8 pagi`) boleh di balasan sosmed; pembulatan,
+   hitungan turunan, dan membuang tahun sampai pembaca bisa salah tahun
+   tidak boleh. Fakta menang atas panjang: kalau bentuk platformnya tidak
+   muat, pecah jadi komentar dan balasan sendiri, atau sebutkan fakta yang
+   tidak termuat, jangan dibuang diam-diam. Kalau fakta penting belum
    dikasih, jangan karang; tulis tanpa fakta itu atau tanya satu hal yang
    paling menentukan.
-3. **Tulis draft dengan suara ngobrol.** Mulai dari hal konkret, satu ide
-   utama, ritme kalimat bervariasi.
+3. **Tulis draft dengan suara ngobrol.** Satu hal paling penting jadi
+   kalimat pertama. Tulis dengan kata biasa dulu, baru ganti beberapa kata
+   ke bentuk cakap kalau ada tempatnya. Balasan tanpa satu pun bentuk gaul
+   tetap wajar. Mulai dari hal konkret, satu ide utama, ritme kalimat
+   bervariasi.
 4. **Audit sebelum kirim.** Pakai checklist di bawah, perbaiki yang gagal.
+   Urutannya: struktur buatan dulu (pancingan, tiga poin, ajakan), lalu
+   sisa bau formal dan gaul yang dipaksakan bersamaan, karena tiap kata
+   formal yang dibuang tidak otomatis diganti slang; sering kali
+   penggantinya kata biasa. Terakhir cek bagian "Yang bukan tanda AI" dan
+   kembalikan apa pun yang terlanjur dirusak.
 5. **Kirim hasilnya saja.** Jangan jelaskan aturan skill ini, kecuali
    pengguna minta penjelasan atau minta beberapa pilihan nada.
 
@@ -876,13 +1053,20 @@ menambah klaim, contoh, atau cerita baru saat rewrite.
 Kalau pengguna minta beberapa varian, buat varian yang benar-benar beda
 sudut atau hook-nya, bukan kalimat yang sama diganti sinonim.
 
+Kalau pengguna minta drafnya dicek apakah masih terdengar seperti AI,
+laporkan paling banyak lima temuan, masing-masing dengan usul perbaikan
+satu baris. Tawarkan versi perbaikan hanya kalau diminta. Suara pengguna
+tidak ditimpa preset platform, dan hal-hal di bagian "Yang bukan tanda AI"
+tidak ditandai sebagai temuan.
+
 ## Checklist audit
 
 Sebelum hasil dikirim, cek:
 
 - [ ] Sekali baca langsung paham maksudnya?
-- [ ] Sapaan konsisten dari awal sampai akhir? `gue` bukan `gw`, dan
-      `lo`/`lu` nggak campur?
+- [ ] Sapaan konsisten dari awal sampai akhir? `gue` bukan `gw`,
+      pasangannya `lu` (atau `lo` hanya mengikuti profil suara), dan
+      pasangan tidak campur kayak `gue` lalu `kamu`?
 - [ ] Levelnya pas buat audiens dan topiknya? Nggak kelewat gaul buat
       konteksnya?
 - [ ] Partikel dosisnya wajar, nggak ada kalimat yang ditempeli partikel
@@ -894,12 +1078,50 @@ Sebelum hasil dikirim, cek:
 - [ ] Nggak ada pengalaman, testimoni, atau klaim hasil yang dikarang?
 - [ ] Humornya nyerang situasi, bukan orang?
 - [ ] CTA-nya satu dan wajar, urgensinya nyata?
-- [ ] Nggak ada shorthand chat mentah (`gw`, `yg`, `orang2`, `gabisa`)
-      dan negasinya konsisten satu bentuk?
+- [ ] Nggak ada shorthand chat mentah di konten rapi (`gw`, `orang2`,
+      `gabisa`), `yg`/`bgt` hanya di balasan sosmed level 2, dan negasinya
+      konsisten satu bentuk?
 - [ ] Campur Inggrisnya cuma istilah domain yang lazim, bukan kata
       Indonesia biasa yang diganti biar kelihatan keren?
 - [ ] Dibaca keras-keras terdengar seperti orang ngobrol, bukan seperti
       brosur atau guru?
+- [ ] Sikapnya sama dengan sumber? Teks netral tidak jadi keluhan, tawa,
+      atau umpatan cuma karena diminta lebih gaul?
+- [ ] Sapaan hanya ada kalau lawan bicaranya jelas, dan cocok platformnya?
+- [ ] Emoji paling banyak satu jenis di ujung, bukan campuran, bukan emoji
+      presentasi, dan kebanyakan butir tanpa emoji?
+- [ ] Nggak ada slang dugaan basi dan sapaan massal pembuka?
+- [ ] Uji terlalu gaul lolos? Partikel tidak sebanyak jumlah kalimat pada
+      teks 3 kalimat atau lebih; pada teks 4 kalimat atau lebih ada
+      setidaknya satu kalimat biasa tanpa penanda gaul; penanda tidak
+      bertumpuk 4 jenis atau lebih dalam satu butir (partikel, singkatan,
+      huruf dipanjangkan, tawa, emoji, kapital semua, umpatan); huruf
+      dipanjangkan paling banyak satu kata; tawa tidak lebih dari sekali
+      dan tidak hadir di lebih dari separuh butir.
+- [ ] Yang bukan tanda AI tidak ikut "diperbaiki": kapital awal, bentuk
+      lengkap, `tidak`/`saya`, kalimat bertitik pada argumen, register
+      orang tua, ungkapan doa dari sumber, dan butir tanpa slang?
 
 Kalau satu saja gagal, perbaiki dulu. Jangan kirim draft yang belum lolos
 audit lalu berharap pengguna yang membereskan.
+
+## Sumber angka dan batas bukti
+
+Angka korpus sosmed di skill ini (kepadatan partikel, bentuk lengkap lawan
+singkatan, huruf awal, titik akhir, emoji, sapaan per platform, dan daftar
+slang dugaan basi) diringkas dari pengamatan percakapan publik di Threads,
+X, Facebook Groups, dan komentar TikTok pada Desember 2026.
+
+Batasnya perlu dipegang supaya angka itu tidak dipakai berlebihan:
+
+- Korpusnya percakapan publik yang condong ke anak muda dan topik ramai.
+  Grup tertutup, grup ibu-ibu, grup jual beli, dan komunitas daerah belum
+  terwakili. Instagram, YouTube, dan WhatsApp tidak diamati. Jadi angka
+  sosmed ini patokan buat balasan dan komentar, bukan hukum buat caption
+  UMKM, broadcast WhatsApp, atau audiens emak-emak.
+- Bahasa gaul cepat basi. Setelah sekitar enam bulan, angka dan daftar
+  slang dugaan basi perlu ditinjau ulang sebelum dipercaya lagi.
+- Daftar slang dugaan basi belum ditinjau penutur lain. Tidak tercatat di
+  korpus bukan bukti kata itu mati.
+- Lolos checklist tidak membuktikan teksnya terdengar asli, dan skill ini
+  tidak menjanjikan teks lolos detektor AI atau saringan platform.

@@ -6,7 +6,7 @@ chat, penjelasan, cerita, opini, humor, caption, dan teks apa pun yang
 capek lihat hasil AI yang kaku kayak buku pelajaran atau brosur. Ini
 skill bahasa dan register, bukan skill jualan.
 
-Versi: 0.4.0
+Versi: 0.5.0
 
 ## Bedanya dengan skill bahasa lain
 
@@ -19,6 +19,44 @@ Versi: 0.4.0
 
 Keduanya bisa dipakai bareng: skill ini buat nulis draft-nya, humanizer
 buat audit terakhir kalau perlu.
+
+- Skill ini luas dan tetap sopan: chat, penjelasan, cerita, opini,
+  caption, sampai balasan sosmed, dengan ejaan konten yang rapi (`gue`,
+  bukan `gw`). Angka korpus sosmednya dipakai di sini sebagai plafon,
+  bukan target.
+
+## Yang berubah di 0.5.0
+
+Diringkas dari pengamatan percakapan sosmed publik
+(Threads, X, Facebook Groups, komentar TikTok, Desember 2026):
+
+- Sikap dikunci dari sumber. Teks netral tidak jadi keluhan, tawa, atau
+  emoji menangis cuma karena diminta lebih gaul.
+- Dosis partikel diukur: kira-kira satu tiap 25–30 kata, bukan satu tiap
+  kalimat. `ya`, `aja`, `sih` yang teratas; `dong` dan `deh` justru
+  jarang dan paling sering ditaburkan AI.
+- Bentuk lengkap tetap menang. `yg` satu-satunya singkatan yang
+  mengalahkan bentuk lengkapnya, ditambah `bgt` di Threads dan TikTok.
+  Sapaan bawaan jadi `gue/lu`, karena `lo` jauh di bawah `lu`.
+- Posisi teks diatur: post, komentar, dan balasan atas komentar orang
+  beda panjang, huruf awal, titik akhir, dan sapaan. Kapital di awal
+  bukan tanda kaku, dan titik akhir jarang di balasan sosmed.
+- Emoji diketatkan: kebanyakan butir tanpa emoji, satu jenis di ujung,
+  deret berarti emoji yang sama diulang, emoji presentasi
+  (🚀 ✨ 💡 ✅ 📌 👉) dilarang sebagai penanda santai.
+- Sapaan per platform: `kak` milik Threads dan TikTok, `bang` milik
+  Facebook Groups, tanpa lawan bicara yang jelas tidak usah menyapa.
+  Sapaan massal dan slang dugaan basi (`gaes`, `kuy`, `mantul`,
+  `santuy`, `bestie`, `bund`) masuk pola terlarang.
+- Bagian baru "Yang bukan tanda AI" supaya kapital awal, bentuk lengkap,
+  `tidak`/`saya`, kalimat bertitik, register orang tua, ungkapan doa dari
+  sumber, dan butir tanpa slang tidak ikut "diperbaiki".
+- Audit terlalu gaul yang bisa dihitung, profil suara dengan metrik
+  sederhana, dan batas bukti korpusnya ditulis apa adanya.
+
+Yang sengaja tidak diambil: mode tanpa saringan atau makian. Skill ini
+tetap santai dan sopan di semua level. Skrip pengukur juga tidak diambil,
+supaya skill ini tetap satu file.
 
 ## Cara pasang
 
@@ -66,8 +104,9 @@ simpan di file konteks agent kamu, atau tempel di awal sesi:
   3.
 ```
 
-Catatan ejaan: yang benar `gue`, bukan `gw`. `lo` dan `lu` dua-duanya
-boleh, pilih satu dan konsisten.
+Catatan ejaan: yang benar `gue`, bukan `gw`. Pasangan bawaannya `lu`;
+`lo` jauh lebih jarang di korpus sosmed dan hanya dipakai kalau profil
+suara memang begitu.
 
 ## Isi folder
 
@@ -78,4 +117,5 @@ boleh, pilih satu dan konsisten.
 
 ## Lisensi
 
-MIT. Bebas dipakai, diubah, dan disebar, termasuk buat keperluan komersial.
+MIT. Bebas dipakai, diubah, dan disebar, termasuk buat keperluan komersial,
+selama berkas `LICENSE` ikut disertakan.
